@@ -1,0 +1,22 @@
+{
+  "name": "freepi-windows-desktop",
+  "productName": "Freepi Desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Freepi coding agent as a Windows desktop app (port of the macOS FreePi Desktop build).",
+  "main": "app/main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron app",
+    "preflight": "node app/preflight.js"
+  },
+  "dependencies": {
+    "@homebridge/node-pty-prebuilt-multiarch": "^0.15.0",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "free-pi-cli": "^0.6.35"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
